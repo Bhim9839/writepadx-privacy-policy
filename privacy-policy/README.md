@@ -1,7 +1,7 @@
 # Privacy Policies
 
 A responsive privacy policy website with separate pages for the Writepad X and
-Smart Player Android apps, plus PDFusion, Doclyst, and Resumora policies:
+Smart Player Android apps, plus PDFusion, Doclyst, Resumora, Musynx, and CineTune policies:
 
 - `/` — Writepad X notes, sharing, widgets, and advertising.
 - `/smart-player/` — Smart Player local media access, playback, and internet
@@ -13,6 +13,12 @@ Smart Player Android apps, plus PDFusion, Doclyst, and Resumora policies:
 - `/resumora/` — Resumora resume builder policy covering 50+ templates,
   resume import and saving, storage access, internet access for ads, and an
   About section.
+- `/musynx/` — Musynx online and offline music policy covering streaming,
+  local audio access, Android playback permissions, and an About section.
+- `/cinetune/` — CineTune gallery, OCR, image search, face grouping, map search,
+  and video/music playback policy.
+- `/intellix/` — Intellix code editor policy covering file access, connected
+  tools, plugins, and Google Mobile Ads, with an About section.
 
 The Smart Player policy is based on the app details provided and avoids
 unverified claims about online services, uploads, or data retention. Verify it
@@ -33,6 +39,22 @@ The `/resumora/` route covers resume creation, importing and saving files,
 storage access, and advertising. Verify the released app's data handling,
 file access scope, ad provider, and policy details before relying on it as a
 formal privacy notice.
+
+The `/musynx/` route covers online music streaming, offline playback, local
+audio access, and permissions that may support networking, background
+playback, and notifications. Confirm the exact permissions and providers
+against the released app before relying on it as a formal privacy notice.
+
+The `/cinetune/` route describes the gallery, OCR, image search, face grouping,
+map search, and media playback features. Confirm on-device versus remote
+processing, location handling, retention, permissions, and third-party
+providers against the released app before relying on it as a formal privacy
+notice.
+
+The `/intellix/` route covers code and project files, Android permissions,
+connected tools and plugins, remote connections, and Google Mobile Ads. Verify
+the released app's integrations, data flows, retention practices, and ad
+provider disclosures before relying on it as a formal privacy notice.
 
 ## Run locally
 
