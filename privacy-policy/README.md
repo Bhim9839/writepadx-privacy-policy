@@ -17,6 +17,11 @@ Smart Player Android apps, plus PDFusion, Doclyst, Resumora, Musynx, and CineTun
   local audio access, Android playback permissions, and an About section.
 - `/cinetune/` — CineTune gallery, OCR, image search, face grouping, map search,
   and video/music playback policy.
+- `/intellix/` — Intellix code editor policy covering file access, connected
+  tools, plugins, and Google Mobile Ads, with an About section.
+- `/intellizex/` — Intellizex Java, Kotlin, and Go IDE policy covering project files,
+  Android permissions, Google AdMob advertising, and connected features, with
+  an About section.
 
 The Smart Player policy is based on the app details provided and avoids
 unverified claims about online services, uploads, or data retention. Verify it
@@ -48,6 +53,17 @@ map search, and media playback features. Confirm on-device versus remote
 processing, location handling, retention, permissions, and third-party
 providers against the released app before relying on it as a formal privacy
 notice.
+
+The `/intellix/` route covers code and project files, Android permissions,
+connected tools and plugins, remote connections, and Google Mobile Ads. Verify
+the released app's integrations, data flows, retention practices, and ad
+provider disclosures before relying on it as a formal privacy notice.
+
+The `/intellizex/` route covers Java, Kotlin, and Go projects, the Android
+permissions supplied for the IDE, and Google AdMob advertising. Confirm file
+access, network destinations, background-task behavior, ad configuration,
+retention, and any other third-party providers against the released app before
+relying on it as a formal privacy notice.
 
 ## Run locally
 
