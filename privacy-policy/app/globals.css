@@ -92,6 +92,13 @@ a {
   object-fit: contain;
 }
 
+.dwg-cadview-shell .cadview-brand-image {
+  display: block;
+  border-radius: 24%;
+  box-shadow: 0 3px 10px rgb(34 49 39 / 16%);
+  object-fit: cover;
+}
+
 .brand-name {
   color: #243229;
   font-size: 19px;

@@ -10,6 +10,8 @@ Smart Player Android apps, plus PDFusion, Doclyst, Resumora, Musynx, and CineTun
   file access, and internet access, with an About section at the bottom.
 - `/doclyst/` — Doclyst document editor policy covering on-device documents,
   internet access for ads, and an About section.
+- `/dwg-cadview/` — DWG CadView CAD and 3D file viewer policy covering DWG,
+  DXF, STL, Android storage access, and battery optimization settings.
 - `/resumora/` — Resumora resume builder policy covering 50+ templates,
   resume import and saving, storage access, internet access for ads, and an
   About section.
@@ -37,6 +39,12 @@ The `/doclyst/` route describes documents as staying on the device, with
 internet access used to display ads and no developer-operated server. Verify
 the released app's file handling, ad provider, and data practices before
 relying on the policy as a formal privacy notice.
+
+The `/dwg-cadview/` route explains the storage and battery-optimization
+permissions supplied for DWG CadView. The permission list does not establish
+the app's file-retention, network, or third-party data practices. Verify these
+details against the released app before relying on the policy as a formal
+privacy notice.
 
 The `/resumora/` route covers resume creation, importing and saving files,
 storage access, and advertising. Verify the released app's data handling,
